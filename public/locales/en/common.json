@@ -1,0 +1,208 @@
+{
+  "meta": {
+    "siteName": "DUVO",
+    "tagline": "Digital Product Studio",
+    "description": "We build digital products that move businesses forward — web platforms, admin panels, and e-commerce built with modern stacks for founders who need to ship fast."
+  },
+  "nav": {
+    "work": "Work",
+    "services": "Services",
+    "process": "Process",
+    "pricing": "Pricing",
+    "startProject": "Start a Project"
+  },
+  "hero": {
+    "badge": "Digital Product Studio",
+    "titleLine": "We build digital products that move businesses",
+    "titleHighlight": "forward.",
+    "subtitle": "From MVP to scale — web platforms, admin panels, and e-commerce built with modern stacks for founders who need to ship fast.",
+    "ctaPrimary": "Start a Project",
+    "ctaSecondary": "View Our Work"
+  },
+  "stats": {
+    "shipped": "Shipped Platforms",
+    "categories": "Product Categories",
+    "stack": "Stack",
+    "starting": "Starting"
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "What we build",
+    "description": "A focused set of capabilities we've refined across every shipped platform.",
+    "items": {
+      "01": {
+        "name": "Web Platforms",
+        "description": "Marketing sites, product landing pages, and content-driven platforms built for speed, SEO, and conversion."
+      },
+      "02": {
+        "name": "Admin & Internal Tools",
+        "description": "Dashboards, back-office panels, and internal systems that give teams control over data and operations."
+      },
+      "03": {
+        "name": "E-Commerce",
+        "description": "Storefronts, checkout flows, and inventory systems built to handle real orders at scale."
+      },
+      "04": {
+        "name": "Custom Software",
+        "description": "Bespoke systems, integrations, and automation built around how your business actually works."
+      }
+    }
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Starting from",
+    "description": "Base scopes to give you a sense of range — every project gets a fixed quote after a discovery call.",
+    "tiers": {
+      "landing": {
+        "name": "Landing Page",
+        "scope": "Single-page site, one round of revisions, deployed and ready.",
+        "price": "5,000,000 UZS"
+      },
+      "business": {
+        "name": "Business Website",
+        "scope": "Multi-page marketing site with CMS-ready content sections.",
+        "price": "12,000,000 UZS"
+      },
+      "platform": {
+        "name": "Web Platform",
+        "scope": "Custom platform with admin panel, authentication, and a database.",
+        "price": "25,000,000 UZS"
+      },
+      "custom": {
+        "name": "Custom Project",
+        "scope": "Complex systems, integrations, or ongoing product partnerships.",
+        "price": "Let's talk"
+      }
+    }
+  },
+  "process": {
+    "eyebrow": "Process",
+    "title": "How a project runs",
+    "description": "A clear five-stage flow from first call to launch, so you always know what's next.",
+    "steps": {
+      "01": {
+        "name": "Discover",
+        "description": "We map goals, users, and constraints before writing a single line of code."
+      },
+      "02": {
+        "name": "Design",
+        "description": "Wireframes and UI direction get signed off before development starts."
+      },
+      "03": {
+        "name": "Build",
+        "description": "Iterative development in weekly cycles with visible progress."
+      },
+      "04": {
+        "name": "Test",
+        "description": "Cross-device QA, performance checks, and stakeholder review."
+      },
+      "05": {
+        "name": "Launch",
+        "description": "Deployment, monitoring, and a handoff walkthrough."
+      }
+    }
+  },
+  "work": {
+    "eyebrow": "Work",
+    "title": "Selected projects",
+    "description": "A look at platforms we've shipped end to end, from first commit to production.",
+    "viewCaseStudy": "View Case Study",
+    "visitSite": "Visit Site",
+    "visitLiveSite": "Visit Live Site",
+    "backToWork": "Back to work",
+    "caseStudy": {
+      "challenge": "Challenge",
+      "solution": "Solution",
+      "result": "Result"
+    },
+    "items": {
+      "edumrx": {
+        "category": "Education CRM",
+        "type": "Learning management system for private schools and course providers",
+        "description": "CRM system for private schools and course providers, with separate Director, Manager, Teacher, and Student panels — covering student management, groups, attendance, homework, payments, and analytics.",
+        "challenge": "Private schools and course providers ran enrollment, class scheduling, and progress tracking across scattered spreadsheets and paper logs. A single student's data lived in three separate places — the registrar's notebook, a teacher's gradebook, and handwritten messages to parents — which caused mismatches and hours of manual reconciliation.",
+        "solution": "Instead of forcing a generic LMS template onto them, we built the system around how registrars and teachers already worked. The admin panel supports bulk enrollment, an exportable gradebook for teachers, and a dedicated progress-report view for parents. Role-based access (admin / teacher / parent) ensures each side only sees what's relevant to them.",
+        "result": [
+          "Time: manual scheduling and enrollment work dropped to a fraction of what it was on spreadsheets",
+          "Errors: with data in a single source, mismatches between registrar, teacher, and parent records nearly disappeared",
+          "Quality: parents can check progress reports themselves, cutting down calls to the school office"
+        ]
+      },
+      "diesel-parts": {
+        "category": "E-commerce Platform",
+        "type": "Online storefront and inventory system for diesel engine parts",
+        "description": "Full e-commerce storefront for diesel engine parts — product catalog, categories, search, filters, wishlist, and cart on the customer side, plus separate Director and Seller admin panels for inventory and order management.",
+        "challenge": "Diesel Parts managed a catalog of thousands of SKUs with fitment data in spreadsheets — every price or stock change had to be copied to the site by hand. Customers often couldn't find the part they needed and called in directly, tying up the sales team with routine questions.",
+        "solution": "We split the system into three connected pieces: a search-optimized catalog, real-time inventory sync with the warehouse, and Stripe-backed checkout. The hardest part was letting the sales team manage pricing and inventory without touching code, so we built a spreadsheet-like admin panel for exactly that.",
+        "result": [
+          "Time: price and stock updates now take seconds — the old manual process took hours",
+          "Conversion: real-time stock visibility nearly eliminated attempts to buy out-of-stock items",
+          "Errors: complaints about price/stock mismatches dropped once manual data copying was removed"
+        ]
+      },
+      "temir-qudrati": {
+        "category": "Landing Page",
+        "type": "Catalog and quote platform for steel and construction materials",
+        "description": "Marketing landing page for a heavy-equipment (loader/forklift) business, built for advertising campaigns and SEO-driven lead generation.",
+        "challenge": "Temir Qudrati sells materials priced by volume, delivery, and current market rates — not something a static price list can capture. The entire sales process ran over phone calls and WhatsApp, the sales team struggled to track many requests at once, and deals sometimes fell through the cracks with no written confirmation.",
+        "solution": "Instead of instant checkout, we built a catalog with a request-a-quote flow: the customer selects material and volume, and the request lands automatically with the sales team. The admin panel shows materials, specs, and every incoming request in one place, tagged by status (new / in review / quoted).",
+        "result": [
+          "Time: responding to a request now takes seconds in an organized panel instead of digging through chats",
+          "Errors: written, structured requests cut down on verbal agreements getting lost",
+          "Conversion: faster response times improved the share of requests that turn into orders"
+        ]
+      },
+      "avtovakum": {
+        "category": "Service Website",
+        "type": "Parts catalog and ordering system for vacuum pump components",
+        "description": "Marketing website for an auto detailing/vacuum service, built as an advertising landing page to drive customer inquiries.",
+        "challenge": "Avtovakum's catalog existed as a static PDF. Technicians and buyers had to manually search a multi-page file for the right part number or model compatibility — slow and prone to mistakes, especially between similar-looking parts for different models.",
+        "solution": "We replaced the PDF with a structured product database with fast search and filtering by part number, model compatibility, or category. Instead of instant checkout, we added an ordering system that routes requests directly to the sales team.",
+        "result": [
+          "Time: finding the right part now takes seconds via search and filters instead of a PDF",
+          "Errors: clear technical specs cut down on orders for the wrong model or part",
+          "Quality: catalog updates now happen from a single place — every user sees the latest data"
+        ]
+      }
+    }
+  },
+  "cta": {
+    "title": "Have a project in mind?",
+    "titleHighlight": "Let's build it.",
+    "subtitle": "Tell us what you're trying to ship. We'll get back to you within a day with next steps.",
+    "button": "Start a Project",
+    "dialogTitle": "Start a project",
+    "dialogDescription": "Fill in a few details and we'll follow up shortly."
+  },
+  "contactForm": {
+    "nameLabel": "Name",
+    "namePlaceholder": "Your name",
+    "nameError": "Enter your name",
+    "emailLabel": "Email",
+    "emailPlaceholder": "you@company.com",
+    "emailError": "Enter a valid email",
+    "projectTypeLabel": "Project Type",
+    "projectTypePlaceholder": "Select a project type",
+    "projectTypeError": "Select a project type",
+    "projectTypes": {
+      "webPlatform": "Web Platform",
+      "adminTool": "Admin & Internal Tools",
+      "ecommerce": "E-Commerce",
+      "custom": "Custom Software"
+    },
+    "messageLabel": "Message",
+    "messagePlaceholder": "Tell us about your project",
+    "messageError": "Tell us a bit more about the project",
+    "submit": "Send Message",
+    "successToast": "Message sent — we'll get back to you within a day."
+  },
+  "footer": {
+    "copyright": "© {{year}} DUVO. All rights reserved.",
+    "shartnoma": "Contract",
+    "support": "Support",
+    "email": "Email"
+  },
+  "languageSwitcher": {
+    "label": "Language"
+  }
+}

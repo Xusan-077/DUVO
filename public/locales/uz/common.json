@@ -1,0 +1,210 @@
+{
+  "meta": {
+    "siteName": "DUVO",
+    "tagline": "Raqamli mahsulotlar studiyasi",
+    "description": "Biz bizneslarni oldinga siljituvchi raqamli mahsulotlar yaratamiz — tez ishga tushirish kerak bo'lgan asoschilar uchun zamonaviy texnologiyalar asosida qurilgan veb-platformalar, admin panellar va onlayn-do'konlar."
+  },
+  "nav": {
+    "work": "Ishlarimiz",
+    "services": "Xizmatlar",
+    "process": "Jarayon",
+    "pricing": "Narxlar",
+    "startProject": "Loyiha boshlash"
+  },
+  "hero": {
+    "badge": "Raqamli mahsulotlar studiyasi",
+    "titleLine": "Biz bizneslarni yangi bosqichga olib chiquvchi raqamli mahsulotlar",
+    "titleHighlight": "yaratamiz.",
+    "subtitle": "MVP'dan kattamiqyosli tizimgacha — tez ishga tushirishni istagan asoschilar uchun zamonaviy texnologiyalar asosida qurilgan veb-platformalar, admin panellar va onlayn-do'konlar.",
+    "ctaPrimary": "Loyiha boshlash",
+    "ctaSecondary": "Ishlarimizni ko'rish"
+  },
+  "stats": {
+    "shipped": "Ishga tushirilgan platformalar",
+    "categories": "Mahsulot toifalari",
+    "stack": "Texnologiyalar",
+    "starting": "Boshlang'ich narx"
+  },
+  "services": {
+    "eyebrow": "Xizmatlar",
+    "title": "Biz nima yaratamiz",
+    "description": "Har bir ishga tushirilgan platformada sayqallangan aniq imkoniyatlar to'plami.",
+    "items": {
+      "01": {
+        "name": "Veb-platformalar",
+        "description": "Tezlik, SEO va konversiya uchun qurilgan marketing saytlari, mahsulot landing sahifalari va kontentga asoslangan platformalar."
+      },
+      "02": {
+        "name": "Admin va ichki tizimlar",
+        "description": "Jamoalarga ma'lumotlar va jarayonlar ustidan nazorat beruvchi dashboard'lar, orqa ofis panellari va ichki tizimlar."
+      },
+      "03": {
+        "name": "Onlayn-savdo",
+        "description": "Haqiqiy buyurtmalarni katta hajmda boshqarish uchun qurilgan onlayn-do'konlar, to'lov jarayonlari va ombor tizimlari."
+      },
+      "04": {
+        "name": "Individual dasturiy ta'minot",
+        "description": "Biznesingiz haqiqatda qanday ishlashiga mos ravishda qurilgan maxsus tizimlar, integratsiyalar va avtomatlashtirish."
+      }
+    }
+  },
+  "pricing": {
+    "eyebrow": "Narxlar",
+    "title": "Boshlang'ich narxlar",
+    "description": "Narx diapazoni haqida tasavvur beruvchi asosiy paketlar — har bir loyiha tanishuv suhbatidan so'ng aniq narxga ega bo'ladi.",
+    "tiers": {
+      "landing": {
+        "name": "Landing sahifa",
+        "scope": "Bir sahifali sayt, bir marta tuzatish, ishga tushirilgan va tayyor.",
+        "price": "5 000 000 so'm"
+      },
+      "business": {
+        "name": "Biznes sayt",
+        "scope": "CMS uchun tayyor kontent bloklari bilan ko'p sahifali marketing sayt.",
+        "price": "12 000 000 so'm"
+      },
+      "platform": {
+        "name": "Veb-platforma",
+        "scope": "Admin panel, avtorizatsiya va ma'lumotlar bazasi bilan maxsus platforma.",
+        "price": "25 000 000 so'm"
+      },
+      "custom": {
+        "name": "Individual loyiha",
+        "scope": "Murakkab tizimlar, integratsiyalar yoki uzoq muddatli hamkorlik.",
+        "price": "Kelishiladi"
+      }
+    }
+  },
+  "process": {
+    "eyebrow": "Jarayon",
+    "title": "Loyiha qanday davom etadi",
+    "description": "Birinchi qo'ng'iroqdan ishga tushirishgacha bo'lgan besh bosqichli aniq jarayon — doim nima kutayotganini bilib turasiz.",
+    "steps": {
+      "01": {
+        "name": "Tadqiqot",
+        "description": "Kod yozishdan oldin maqsadlar, foydalanuvchilar va cheklovlarni aniqlaymiz."
+      },
+      "02": {
+        "name": "Dizayn",
+        "description": "Ishlab chiqish boshlanishidan oldin wireframe va UI yo'nalishi tasdiqlanadi."
+      },
+      "03": {
+        "name": "Ishlab chiqish",
+        "description": "Haftalik davrlar bo'yicha bosqichma-bosqich rivojlanish, jarayon doim ko'rinib turadi."
+      },
+      "04": {
+        "name": "Test qilish",
+        "description": "Turli qurilmalarda QA, tezlik tekshiruvi va mijoz bilan ko'rib chiqish."
+      },
+      "05": {
+        "name": "Ishga tushirish",
+        "description": "Deploy, monitoring va yakuniy topshirish bo'yicha yo'riqnoma."
+      }
+    }
+  },
+  "work": {
+    "eyebrow": "Ishlarimiz",
+    "title": "Tanlangan loyihalar",
+    "description": "Birinchi commit'dan production'gacha to'liq olib borgan platformalarimizga bir nazar.",
+    "viewCaseStudy": "Case study'ni ko'rish",
+    "visitSite": "Saytga o'tish",
+    "visitLiveSite": "Saytga o'tish",
+    "backToWork": "Ishlarimizga qaytish",
+    "caseStudy": {
+      "challenge": "Muammo",
+      "solution": "Yechim",
+      "result": "Natija"
+    },
+    "items": {
+      "edumrx": {
+        "category": "Ta'lim uchun CRM",
+        "type": "Xususiy maktablar va kurs markazlari uchun ta'lim boshqaruv tizimi",
+        "description": "Xususiy maktablar va kurs markazlari uchun CRM tizimi — Direktor, Menejer, O'qituvchi va O'quvchi uchun alohida panellar bilan; o'quvchilarni boshqarish, guruhlar, davomat, uy vazifalari, to'lovlar va analitika.",
+        "challenge": "Xususiy maktablar va kurs markazlari o'quvchilarni ro'yxatga olish, dars jadvalini tuzish va progressni kuzatishni turli Excel jadvallari va qog'oz jurnallar orqali yuritardi. Bitta o'quvchi haqidagi ma'lumot uchta joyda — registratura daftarida, o'qituvchining baholar jurnalida va ota-onalarga yuboriladigan qo'lda yozilgan xabarlarda — alohida saqlanardi, bu esa ma'lumotlar mos kelmasligi va ko'p vaqt talab qiluvchi qo'lda ishlarga olib kelardi.",
+        "solution": "Umumiy LMS shablonini joriy qilish o'rniga, tizimni registratorlar va o'qituvchilarning kundalik ish uslubidan kelib chiqib qurdik. Admin panel ommaviy ro'yxatga olishni, o'qituvchilar uchun eksport qilinadigan baholar jurnalini va ota-onalar uchun alohida progress hisobot oynasini beradi. Rolga asoslangan kirish huquqi (admin / o'qituvchi / ota-ona) har bir tomon faqat o'ziga kerakli ma'lumotni ko'rishini ta'minlaydi.",
+        "result": [
+          "Vaqt: jadval va ro'yxatga olish bilan bog'liq qo'lda bajariladigan ish bir necha baravar kamaydi",
+          "Xato soni: ma'lumot bitta manbada saqlangani sababli registratura, o'qituvchi va ota-ona o'rtasidagi nomuvofiqliklar deyarli yo'qoldi",
+          "Sifat: ota-onalar progress hisobotini o'zi ko'ra oladi, bu administratsiyaga tushgan qo'ng'iroqlar sonini kamaytirdi"
+        ]
+      },
+      "diesel-parts": {
+        "category": "E-commerce platforma",
+        "type": "Dizel dvigatel qismlari uchun onlayn-do'kon va ombor tizimi",
+        "description": "Dizel dvigatel qismlari uchun to'liq elektron-tijorat vitrinasi — mahsulotlar katalogi, toifalar, qidiruv, filtrlar, sevimlilar va xarid savati mijoz tomonida, shuningdek ombor va buyurtmalarni boshqarish uchun Direktor va Sotuvchi uchun alohida admin panellar.",
+        "challenge": "Diesel Parts minglab SKU va moslik ma'lumotlarini o'z ichiga olgan katalogni Excel jadvallarida boshqarardi — narx yoki ombor qoldig'i o'zgarsa, buni qo'lda saytga ko'chirish kerak edi. Xaridorlar kerakli qismni topa olmay ko'pincha telefon orqali so'rashga majbur bo'lardi, bu esa sotuv jamoasini oddiy so'rovlar bilan band qilib qo'ygandi.",
+        "solution": "Katalog, to'lov va admin boshqaruvini uchta bog'liq qismga ajratdik: qidiruvga optimallashtirilgan katalog, ombor tizimi bilan real vaqtda sinxronlashuv va Stripe orqali to'lov. Eng murakkab qism — narx va ombor ma'lumotlarini kod o'zgartirmasdan boshqarish edi, buning uchun sotuv jamoasi jadval ko'rinishida ishlaydigan admin panel yaratildi.",
+        "result": [
+          "Vaqt: narx/ombor yangilanishi bir necha soniyada amalga oshadi — avvalgi qo'lda kiritish bir necha soatni olardi",
+          "Konversiya: real vaqt qoldig'i tufayli \"mavjud emas\" mahsulotga urinishlar deyarli yo'qoldi",
+          "Xato soni: qo'lda ma'lumot ko'chirish yo'qolgani sababli narx/ombor nomuvofiqligi bilan bog'liq shikoyatlar kamaydi"
+        ]
+      },
+      "temir-qudrati": {
+        "category": "Landing sahifa",
+        "type": "Qurilish materiallari uchun katalog va narx so'rash platformasi",
+        "description": "Og'ir texnika (yuk ko'targich/pogruzchik) biznesi uchun marketing landing sahifasi — reklama kampaniyalari va SEO orqali mijoz jalb qilish uchun yaratilgan.",
+        "challenge": "Temir Qudrati narxi hajm, yetkazib berish va bozor stavkalariga bog'liq materiallarni sotadi — buni statik narxlar ro'yxati bilan aks ettirib bo'lmasdi. Butun savdo jarayoni telefon va WhatsApp orqali yuritilardi, sotuv jamoasi ko'plab so'rovlarni kuzatishda qiynalardi va yozma tasdiq bo'lmagani uchun kelishuvlar ba'zan yo'qolib qolardi.",
+        "solution": "Tezkor to'lov o'rniga narx so'rash jarayoniga asoslangan katalog qurdik: xaridor material va hajmni tanlaydi, so'rov avtomatik sotuv jamoasiga tushadi. Admin panel materiallar, xususiyatlar va kelib tushayotgan barcha so'rovlarni bitta joyda, holati bilan (yangi / ko'rib chiqilmoqda / narx berildi) ko'rsatadi.",
+        "result": [
+          "Vaqt: so'rovga javob berish endi tartiblangan panelda bir necha soniyada amalga oshadi",
+          "Xato soni: yozma, tizimlashtirilgan so'rovlar tufayli og'zaki kelishuvlar yo'qolib qolish holatlari kamaydi",
+          "Konversiya: javob berish tezligi oshgani sababli so'rovdan buyurtmaga o'tish ulushi yaxshilandi"
+        ]
+      },
+      "avtovakum": {
+        "category": "Xizmat sayti",
+        "type": "Vakuum nasos qismlari uchun katalog va buyurtma tizimi",
+        "description": "Avto-detayling/vakuum xizmati uchun marketing sayti — mijozlarning murojaatlarini jalb qilish maqsadida reklama landing sahifasi sifatida yaratilgan.",
+        "challenge": "Avtovakum katalogi statik PDF fayl ko'rinishida edi. Texniklar va xaridorlar kerakli qism raqami yoki model mosligini topish uchun ko'p sahifali PDF'ni qo'lda qidirishga majbur bo'lardi, bu esa sekin va xatoga moyil jarayon edi.",
+        "solution": "PDF o'rniga qidiruv va filtrlashga qulay, tuzilgan mahsulotlar bazasi yaratdik — qism raqami, model mosligi yoki toifa bo'yicha izlash mumkin. Tezkor to'lov o'rniga so'rovlarni to'g'ridan-to'g'ri sotuv jamoasiga yo'naltiruvchi buyurtma tizimi qo'shildi.",
+        "result": [
+          "Vaqt: kerakli qismni topish endi filtr va qidiruv orqali bir necha soniyada amalga oshadi",
+          "Xato soni: aniq texnik xususiyatlar ko'rsatilgani sababli noto'g'ri model/qism buyurtma qilish holatlari kamaydi",
+          "Sifat: katalogni yangilash endi bitta joydan amalga oshiriladi — barcha foydalanuvchi eng so'nggi ma'lumotni ko'radi"
+        ]
+      }
+    }
+  },
+  "cta": {
+    "title": "Loyihangiz bormi?",
+    "titleHighlight": "Keling, uni yarataylik.",
+    "subtitle": "Nima ishga tushirmoqchi ekaningizni ayting. Biz bir kun ichida keyingi qadamlar bilan bog'lanamiz.",
+    "button": "Loyiha boshlash",
+    "dialogTitle": "Loyihani boshlash",
+    "dialogDescription": "Bir nechta ma'lumotlarni to'ldiring, tez orada siz bilan bog'lanamiz."
+  },
+  "contactForm": {
+    "nameLabel": "Ism",
+    "namePlaceholder": "Ismingiz",
+    "nameError": "Ismingizni kiriting",
+    "emailLabel": "Email",
+    "emailPlaceholder": "siz@kompaniya.com",
+    "emailError": "To'g'ri email kiriting",
+    "projectTypeLabel": "Loyiha turi",
+    "projectTypePlaceholder": "Loyiha turini tanlang",
+    "projectTypeError": "Loyiha turini tanlang",
+    "projectTypes": {
+      "webPlatform": "Veb-platforma",
+      "adminTool": "Admin va ichki tizimlar",
+      "ecommerce": "Onlayn-savdo",
+      "custom": "Individual dasturiy ta'minot"
+    },
+    "messageLabel": "Xabar",
+    "messagePlaceholder": "Loyihangiz haqida yozing",
+    "messageError": "Loyiha haqida biroz ko'proq ma'lumot bering",
+    "submit": "Xabar yuborish",
+    "successToast": "Xabar yuborildi — bir kun ichida javob beramiz."
+  },
+  "footer": {
+    "copyright": "© {{year}} DUVO. Barcha huquqlar himoyalangan.",
+    "shartnoma": "Shartnoma",
+    "support": "Support",
+    "muloqot": "Muloqot",
+    "topshirish": "Topshirish paketi",
+    "email": "Email"
+  },
+  "languageSwitcher": {
+    "label": "Til"
+  }
+}
