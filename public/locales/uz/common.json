@@ -9,6 +9,7 @@
     "services": "Xizmatlar",
     "process": "Jarayon",
     "pricing": "Narxlar",
+    "docs": "Hujjatlar",
     "startProject": "Loyiha boshlash"
   },
   "hero": {
@@ -17,7 +18,13 @@
     "titleHighlight": "yaratamiz.",
     "subtitle": "MVP'dan kattamiqyosli tizimgacha — tez ishga tushirishni istagan asoschilar uchun zamonaviy texnologiyalar asosida qurilgan veb-platformalar, admin panellar va onlayn-do'konlar.",
     "ctaPrimary": "Loyiha boshlash",
-    "ctaSecondary": "Ishlarimizni ko'rish"
+    "ctaSecondary": "Ishlarimizni ko'rish",
+    "showcase": {
+      "url": "domain.uz",
+      "techBadge": "Next.js 15 / NestJS",
+      "statValue": "500+",
+      "statLabel": "faol foydalanuvchi"
+    }
   },
   "stats": {
     "shipped": "Ishga tushirilgan platformalar",

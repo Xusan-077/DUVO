@@ -1,6 +1,7 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
 import { Manrope, JetBrains_Mono } from "next/font/google";
+import { ReactLenis } from "lenis/react";
 import { Navbar } from "@/components/layout/navbar";
 import { Footer } from "@/components/layout/footer";
 import { Toaster } from "@/components/ui/sonner";
@@ -24,6 +25,10 @@ export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
 }
 
+export const viewport: Viewport = {
+  themeColor: "#2338D8",
+};
+
 export async function generateMetadata({
   params,
 }: {
@@ -43,6 +48,16 @@ export async function generateMetadata({
       template: `%s | ${SITE_NAME}`,
     },
     description,
+    icons: {
+      icon: [
+        { url: "/favicon.svg", type: "image/svg+xml" },
+        { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+        { url: "/favicon-16x16.png", sizes: "16x16", type: "image/png" },
+      ],
+      apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+      other: [{ rel: "mask-icon", url: "/favicon.svg", color: "#2338D8" }],
+    },
+    manifest: "/site.webmanifest",
     openGraph: {
       type: "website",
       siteName: SITE_NAME,
@@ -79,12 +94,14 @@ export default async function RootLayout({
       className={`${manrope.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <TranslationsProvider key={locale} locale={locale} resources={resources}>
-          <Navbar />
-          <main className="flex-1">{children}</main>
-          <Footer locale={locale} />
-          <Toaster />
-        </TranslationsProvider>
+        <ReactLenis root options={{ lerp: 0.1, duration: 1.2, smoothWheel: true }}>
+          <TranslationsProvider key={locale} locale={locale} resources={resources}>
+            <Navbar />
+            <main className="flex-1">{children}</main>
+            <Footer locale={locale} />
+            <Toaster />
+          </TranslationsProvider>
+        </ReactLenis>
       </body>
     </html>
   );

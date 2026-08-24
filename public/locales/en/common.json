@@ -9,6 +9,7 @@
     "services": "Services",
     "process": "Process",
     "pricing": "Pricing",
+    "docs": "Documents",
     "startProject": "Start a Project"
   },
   "hero": {
@@ -17,7 +18,13 @@
     "titleHighlight": "forward.",
     "subtitle": "From MVP to scale — web platforms, admin panels, and e-commerce built with modern stacks for founders who need to ship fast.",
     "ctaPrimary": "Start a Project",
-    "ctaSecondary": "View Our Work"
+    "ctaSecondary": "View Our Work",
+    "showcase": {
+      "url": "domain.uz",
+      "techBadge": "Next.js 15 / NestJS",
+      "statValue": "500+",
+      "statLabel": "active users"
+    }
   },
   "stats": {
     "shipped": "Shipped Platforms",

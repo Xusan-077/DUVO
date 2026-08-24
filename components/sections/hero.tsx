@@ -9,6 +9,8 @@ import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { defaultLocale, isLocale, type Locale } from "@/lib/i18n/settings"
 
+import { HeroShowcase } from "./hero-showcase"
+
 const STAT_VALUES = ["04", "3", "Next.js / NestJS", "5M+ UZS"]
 const STAT_KEYS = ["shipped", "categories", "stack", "starting"] as const
 
@@ -41,60 +43,64 @@ export function Hero() {
         variants={container}
         initial="hidden"
         animate="show"
-        className="mx-auto max-w-7xl px-6 pt-40 pb-16"
+        className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-6 pt-40 pb-16 lg:grid-cols-2 lg:items-center lg:gap-16"
       >
-        <motion.div variants={item}>
-          <Badge variant="secondary" className="mb-6 uppercase tracking-wide">
-            {t("hero.badge")}
-          </Badge>
-        </motion.div>
+        <div>
+          <motion.div variants={item}>
+            <Badge variant="secondary" className="mb-6 uppercase tracking-wide">
+              {t("hero.badge")}
+            </Badge>
+          </motion.div>
 
-        <motion.h1
-          variants={item}
-          className="max-w-3xl font-display text-4xl font-semibold tracking-tight text-foreground sm:text-5xl md:text-6xl"
-        >
-          {t("hero.titleLine")}{" "}
-          <span className="text-muted-foreground">{t("hero.titleHighlight")}</span>
-        </motion.h1>
-
-        <motion.p
-          variants={item}
-          className="mt-6 max-w-xl text-lg text-muted-foreground"
-        >
-          {t("hero.subtitle")}
-        </motion.p>
-
-        <motion.div
-          variants={item}
-          className="mt-8 flex flex-wrap items-center gap-4"
-        >
-          <Button size="lg" render={<Link href={`/${locale}#contact`} />}>
-            {t("hero.ctaPrimary")}
-          </Button>
-          <Button
-            size="lg"
-            variant="outline"
-            render={<Link href={`/${locale}#work`} />}
+          <motion.h1
+            variants={item}
+            className="max-w-3xl font-display text-4xl font-semibold tracking-tight text-foreground sm:text-5xl md:text-6xl"
           >
-            {t("hero.ctaSecondary")}
-          </Button>
-        </motion.div>
+            {t("hero.titleLine")}{" "}
+            <span className="text-muted-foreground">{t("hero.titleHighlight")}</span>
+          </motion.h1>
 
-        <motion.div
-          variants={item}
-          className="mt-20 grid grid-cols-2 gap-8 border-t border-border pt-8 sm:grid-cols-4"
-        >
-          {STAT_KEYS.map((key, i) => (
-            <div key={key}>
-              <p className="font-mono text-xl font-medium text-foreground sm:text-2xl">
-                {STAT_VALUES[i]}
-              </p>
-              <p className="mt-1 text-sm text-muted-foreground">
-                {t(`stats.${key}`)}
-              </p>
-            </div>
-          ))}
-        </motion.div>
+          <motion.p
+            variants={item}
+            className="mt-6 max-w-xl text-lg text-muted-foreground"
+          >
+            {t("hero.subtitle")}
+          </motion.p>
+
+          <motion.div
+            variants={item}
+            className="mt-8 flex flex-wrap items-center gap-4"
+          >
+            <Button size="lg" render={<Link href={`/${locale}#contact`} />}>
+              {t("hero.ctaPrimary")}
+            </Button>
+            <Button
+              size="lg"
+              variant="outline"
+              render={<Link href={`/${locale}#work`} />}
+            >
+              {t("hero.ctaSecondary")}
+            </Button>
+          </motion.div>
+
+          <motion.div
+            variants={item}
+            className="mt-20 grid grid-cols-2 gap-8 border-t border-border pt-8 sm:grid-cols-4"
+          >
+            {STAT_KEYS.map((key, i) => (
+              <div key={key}>
+                <p className="font-mono text-xl font-medium text-foreground sm:text-2xl">
+                  {STAT_VALUES[i]}
+                </p>
+                <p className="mt-1 text-sm text-muted-foreground">
+                  {t(`stats.${key}`)}
+                </p>
+              </div>
+            ))}
+          </motion.div>
+        </div>
+
+        <HeroShowcase />
       </motion.div>
     </section>
   )
