@@ -22,12 +22,12 @@ export async function Footer({ locale }: { locale: Locale }) {
 
   return (
     <footer className="border-t border-border">
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6">
-        <p className="text-sm text-muted-foreground">
+      <div className="mx-auto flex max-w-7xl flex-col items-center gap-4 px-6 py-6 sm:h-16 sm:flex-row sm:justify-between sm:gap-0 sm:py-0">
+        <p className="text-center text-sm text-muted-foreground sm:text-left">
           {t("footer.copyright", { year: new Date().getFullYear() })}
         </p>
 
-        <nav className="flex items-center gap-6">
+        <nav className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 sm:justify-end">
           {links.map((link) => (
             <Link
               key={link.href}

@@ -5,7 +5,7 @@ import Image from "next/image"
 import Link from "next/link"
 import { useParams, usePathname } from "next/navigation"
 import { useTranslation } from "react-i18next"
-import { Menu, ChevronDown } from "lucide-react"
+import { Menu, ChevronDown, ChevronRight } from "lucide-react"
 import { motion } from "motion/react"
 
 import { cn } from "@/lib/utils"
@@ -186,8 +186,8 @@ export function Navbar() {
             <Menu />
             <span className="sr-only">Open menu</span>
           </SheetTrigger>
-          <SheetContent side="right" className="w-3/4 sm:max-w-sm">
-            <SheetHeader>
+          <SheetContent side="right" className="gap-0 p-0 sm:max-w-sm">
+            <SheetHeader className="border-b border-border px-6 py-5">
               <SheetTitle>
                 <Image
                   src="/logo/duvo-logo-dark.svg"
@@ -197,63 +197,72 @@ export function Navbar() {
                 />
               </SheetTitle>
             </SheetHeader>
-            <nav className="flex flex-col gap-1 px-4">
+
+            <nav className="flex min-h-0 flex-1 flex-col divide-y divide-border overflow-y-auto">
               {navLinks.map((link, index) => (
                 <motion.div
                   key={link.href}
                   initial={{ opacity: 0, x: 16 }}
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ duration: 0.25, delay: index * 0.04 }}
+                  whileTap={{ scale: 0.98 }}
                 >
                   <SheetClose
                     render={
                       <Link
                         href={link.href}
-                        className="border-b border-border py-3 text-base font-medium text-foreground"
+                        className="group flex items-center gap-4 px-6 py-4 transition-colors hover:bg-muted active:bg-muted"
                       />
                     }
                   >
-                    {link.label}
+                    <span className="font-mono text-xs text-muted-foreground">
+                      {String(index + 1).padStart(2, "0")}
+                    </span>
+                    <span
+                      className={cn(
+                        "flex-1 font-display text-lg font-medium transition-colors",
+                        link.id === activeLink
+                          ? "text-foreground"
+                          : "text-foreground/70 group-hover:text-foreground"
+                      )}
+                    >
+                      {link.label}
+                    </span>
+                    <ChevronRight className="size-4 -translate-x-1 text-muted-foreground opacity-0 transition-all group-hover:translate-x-0 group-hover:opacity-100" />
                   </SheetClose>
                 </motion.div>
               ))}
 
               {docLinks.length > 0 && (
-                <>
-                  <motion.p
-                    initial={{ opacity: 0 }}
-                    animate={{ opacity: 1 }}
-                    transition={{ duration: 0.25, delay: navLinks.length * 0.04 }}
-                    className="pt-4 text-xs font-medium tracking-wider text-muted-foreground uppercase"
-                  >
+                <motion.div
+                  initial={{ opacity: 0, x: 16 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  transition={{ duration: 0.25, delay: navLinks.length * 0.04 }}
+                  className="px-6 py-4"
+                >
+                  <p className="font-mono text-xs tracking-wider text-muted-foreground uppercase">
                     {t("nav.docs")}
-                  </motion.p>
-                  {docLinks.map((link, index) => (
-                    <motion.div
-                      key={link.href}
-                      initial={{ opacity: 0, x: 16 }}
-                      animate={{ opacity: 1, x: 0 }}
-                      transition={{
-                        duration: 0.25,
-                        delay: (navLinks.length + index) * 0.04,
-                      }}
-                    >
+                  </p>
+                  <div className="mt-3 flex flex-col gap-3">
+                    {docLinks.map((link) => (
                       <SheetClose
+                        key={link.href}
                         render={
                           <Link
                             href={link.href}
-                            className="border-b border-border py-3 text-sm text-muted-foreground"
+                            className="text-sm text-muted-foreground transition-colors hover:text-foreground"
                           />
                         }
                       >
                         {link.label}
                       </SheetClose>
-                    </motion.div>
-                  ))}
-                </>
+                    ))}
+                  </div>
+                </motion.div>
               )}
             </nav>
-            <div className="mt-auto flex flex-col gap-4 p-4">
+
+            <div className="flex flex-col gap-4 border-t border-border p-6 pb-[max(1.5rem,env(safe-area-inset-bottom))]">
               <LanguageSwitcher locale={locale} />
               <SheetClose
                 render={
